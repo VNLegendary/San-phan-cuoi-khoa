@@ -1,26 +1,84 @@
 <!DOCTYPE html>
-<html>
+<html lang="vi">
 <head>
-  <meta charset="UTF-8">
-  <title>Food Menu</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<title>Chicken Nugget Menu</title>
+<link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-<div class="app">
-  <aside>
-    <h3>4Takeaway</h3>
-    <p>Home</p>
-    <p onclick="logout()">Logout</p>
-  </aside>
+<!-- TASKBAR -->
+<div class="taskbar">
 
-  <main>
-    <h1>Food Menu</h1>
-    <div class="card">🍔 Burger - $5</div>
-    <div class="card">🍗 Chicken - $6</div>
-  </main>
+    <div class="icon" onclick="goMenu()">🏠</div>
+
+    <div class="icon" onclick="goRegister()">⬆</div>
+
+    <div class="icon" onclick="goLogin()">⬇</div>
+
 </div>
 
-<script src="auth.js"></script>
+
+<!-- MAIN MENU -->
+<div class="menu-container">
+
+    <h1 class="title">CHICKEN NUGGET</h1>
+
+    <div class="food-grid">
+
+        <!-- GÀ RÁN -->
+<div class="food-card">
+    <div class="img-placeholder">
+        <img src="image/kinnh-nghiệm-mở-quán-gà-rán-7.jpg">
+    </div>
+    <button onclick="location.href='garan.html'">MUA</button>
+</div>
+
+<!-- KHOAI TÂY -->
+<div class="food-card">
+    <div class="img-placeholder">
+        <img src="image/khoai-tay-chien.jpg">
+    </div>
+    <button onclick="location.href='khoaitaychien.html'">MUA</button>
+</div>
+
+<!-- CƠM CHIÊN -->
+<div class="food-card">
+    <div class="img-placeholder">
+        <img src="image/Com-chien-duong-chau-mon-an-sang-day-du-dinh-duong.png">
+    </div>
+    <button onclick="location.href='comchienduongchau.html'">MUA</button>
+</div>
+
+<!-- SPAGHETTI -->
+<div class="food-card">
+    <div class="img-placeholder">
+        <img src="image/images.jpg">
+    </div>
+    <button onclick="location.href='spaghetti.html'">MUA</button>
+</div>
+
+
+<script>
+
+function goDetail(page){
+    window.location.href = page;
+}
+
+function goMenu(){
+    window.location.href = "menu.html";
+}
+
+function goRegister(){
+    window.location.href = "register.html";
+}
+
+function goLogin(){
+    window.location.href = "login.html";
+}
+
+</script>
+
 </body>
 </html>

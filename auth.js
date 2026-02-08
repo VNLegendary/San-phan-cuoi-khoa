@@ -1,33 +1,35 @@
-function register() {
-  const user = document.getElementById("user").value;
-  const pass = document.getElementById("pass").value;
+function register(){
 
-  if (!user || !pass) {
-    alert("Fill all fields");
-    return;
-  }
+let user = document.getElementById("user").value
+let pass = document.getElementById("pass").value
+let repass = document.getElementById("repass").value
 
-  localStorage.setItem("user", user);
-  localStorage.setItem("pass", pass);
-
-  alert("Register success!");
-  window.location.href = "login.html";
+if(pass !== repass){
+alert("Mật khẩu không khớp")
+return
 }
 
-function login() {
-  const user = document.getElementById("user").value;
-  const pass = document.getElementById("pass").value;
+localStorage.setItem("user",user)
+localStorage.setItem("pass",pass)
 
-  if (
-    user === localStorage.getItem("user") &&
-    pass === localStorage.getItem("pass")
-  ) {
-    window.location.href = "menu.html";
-  } else {
-    alert("Wrong username or password");
-  }
+alert("Đăng ký thành công")
+
+window.location.href="login.html"
 }
 
-function logout() {
-  window.location.href = "login.html";
+
+function login(){
+
+let user = document.getElementById("loginUser").value
+let pass = document.getElementById("loginPass").value
+
+if(
+user === localStorage.getItem("user") &&
+pass === localStorage.getItem("pass")
+){
+window.location.href="menu.html"
+}
+else{
+alert("Sai tài khoản hoặc mật khẩu")
+}
 }

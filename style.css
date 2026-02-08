@@ -1,67 +1,270 @@
-* {
-  font-family: Arial;
-  box-sizing: border-box;
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI;
 }
 
-body {
-  background: #f2f2f2;
-  margin: 0;
+.auth-body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+
+background:linear-gradient(270deg,#ff7eb3,#ff758c,#ffb199);
+background-size:400% 400%;
+animation:bgMove 8s infinite;
 }
 
-/* LOGIN & REGISTER */
-.box {
-  width: 300px;
-  margin: 100px auto;
-  background: white;
-  padding: 20px;
-  border-radius: 12px;
-  text-align: center;
+@keyframes bgMove{
+0%{background-position:0%}
+50%{background-position:100%}
+100%{background-position:0%}
 }
 
-.box input {
-  width: 100%;
-  padding: 10px;
-  margin: 10px 0;
+.auth-box{
+width:340px;
+padding:40px;
+
+border-radius:20px;
+background:rgba(255,255,255,0.25);
+backdrop-filter:blur(15px);
+
+box-shadow:0 8px 32px rgba(0,0,0,0.2);
+
+animation:fade 0.6s ease;
 }
 
-.box button {
-  width: 100%;
-  padding: 10px;
-  background: #ff3b6a;
-  color: white;
-  border: none;
-  border-radius: 8px;
+@keyframes fade{
+from{opacity:0; transform:translateY(30px);}
+to{opacity:1;}
 }
 
-.box a {
-  text-decoration: none;
-  color: blue;
+.auth-box h1{
+color:white;
+margin-bottom:20px;
 }
 
-/* MENU */
-.app {
-  display: flex;
-  height: 100vh;
+.auth-box input{
+width:100%;
+padding:12px;
+margin-bottom:15px;
+
+border:none;
+border-radius:10px;
+background:rgba(255,255,255,0.8);
 }
 
-aside {
-  width: 200px;
-  background: white;
-  padding: 20px;
+.auth-box button{
+width:100%;
+padding:12px;
+border:none;
+border-radius:12px;
+
+background:linear-gradient(45deg,#ff416c,#ff4b2b);
+color:white;
+font-weight:bold;
+cursor:pointer;
 }
 
-aside p {
-  cursor: pointer;
-  margin: 15px 0;
+.auth-box span{
+display:block;
+margin-top:15px;
+color:white;
+text-align:center;
 }
 
-main {
-  padding: 30px;
+.auth-box a{
+color:white;
+font-weight:bold;
+text-decoration:none;
+}
+/* ================= RESET ================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Segoe UI, sans-serif;
 }
 
-.card {
-  background: white;
-  padding: 15px;
-  margin-top: 10px;
-  border-radius: 8px;
+
+
+/* ================= BACKGROUND GRADIENT ================= */
+
+body{
+    min-height:100vh;
+
+    background: linear-gradient(
+        135deg,
+        #ff5f6d,
+        #ff9966,
+        #ff6a88
+    );
+
+    display:flex;
+}
+
+
+
+/* ================= TASKBAR ================= */
+
+.taskbar{
+    position:fixed;
+    left:15px;
+    top:15px;
+
+    width:70px;
+    height:calc(100vh - 30px);
+
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:20px 0;
+
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(25px);
+
+    border-radius:35px;
+}
+
+.taskbar a{
+    font-size:22px;
+    text-decoration:none;
+    color:white;
+    transition:0.3s;
+}
+
+.taskbar a:hover{
+    transform:scale(1.2);
+}
+
+
+
+/* ================= MAIN CONTAINER ================= */
+
+.menu-container{
+    width:100%;
+    margin-left:110px;
+    padding:40px;
+}
+
+
+
+/* ================= TITLE ================= */
+
+.title-box{
+    width:fit-content;
+    margin:auto;
+    margin-bottom:40px;
+
+    padding:15px 55px;
+
+    background: rgba(255,255,255,0.25);
+    backdrop-filter: blur(25px);
+
+    border-radius:20px;
+}
+
+.title{
+    font-size:40px;
+    color:white;
+    letter-spacing:2px;
+}
+
+
+
+/* ================= GRID ================= */
+
+.food-grid{
+    width:100%;
+    max-width:1200px;
+    margin:auto;
+
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:45px;
+}
+
+
+
+/* ================= FOOD CARD ================= */
+
+.food-card{
+    padding:35px;
+
+    background: rgba(255,255,255,0.25);
+    backdrop-filter: blur(25px);
+
+    border-radius:30px;
+
+    transition:0.35s ease;
+}
+
+.food-card:hover{
+    transform: translateY(-12px) scale(1.02);
+
+    box-shadow:0 15px 40px rgba(0,0,0,0.25);
+}
+
+
+
+/* ================= IMAGE PLACE ================= */
+
+.img-placeholder{
+    width:100%;
+    height:180px;
+
+    border-radius:20px;
+    border:2px dashed rgba(255,255,255,0.8);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    color:white;
+    font-weight:bold;
+    letter-spacing:1px;
+
+    margin-bottom:22px;
+}
+
+
+
+/* ================= BUTTON ================= */
+
+.food-card button{
+    width:100%;
+
+    padding:13px;
+
+    border:none;
+    border-radius:25px;
+
+    font-size:15px;
+    font-weight:bold;
+
+    background: linear-gradient(
+        135deg,
+        #ff512f,
+        #dd2476
+    );
+
+    color:white;
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+.food-card button:hover{
+    transform:scale(1.05);
+    box-shadow:0 8px 20px rgba(0,0,0,0.3);
+}
+.img-placeholder img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    border-radius:18px;
 }

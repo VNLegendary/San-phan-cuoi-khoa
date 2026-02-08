@@ -1,19 +1,29 @@
 <!DOCTYPE html>
-<html>
+<html lang="vi">
 <head>
-  <meta charset="UTF-8">
-  <title>Register</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<title>Đăng ký</title>
+<link rel="stylesheet" href="style.css">
 </head>
-<body>
 
-<div class="box">
-  <h2>Register</h2>
-  <input id="user" placeholder="Username">
-  <input id="pass" type="password" placeholder="Password">
-  <button onclick="register()">Register</button>
-  <p><a href="login.html">Back to Login</a></p>
-</div>
+<body class="auth-body">
+
+<form class="auth-box">
+
+<h1>Đăng ký</h1>
+
+<input id="user" placeholder="Tên tài khoản" required>
+<input id="email" placeholder="Email" required>
+<input id="pass" type="password" placeholder="Mật khẩu" required>
+<input id="repass" type="password" placeholder="Nhập lại mật khẩu" required>
+
+<button type="button" onclick="register()">Đăng ký</button>
+
+<span>Đã có tài khoản?
+<a href="login.html">Đăng nhập</a>
+</span>
+
+</form>
 
 <script src="auth.js"></script>
 </body>

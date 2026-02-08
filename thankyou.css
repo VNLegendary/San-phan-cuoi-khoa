@@ -1,0 +1,72 @@
+body{
+margin:0;
+font-family:Arial, sans-serif;
+
+/* gradient nền */
+background:linear-gradient(135deg,#ff5f6d,#ff9966);
+
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+/* ===== KHUNG LỚN ===== */
+.thank-container{
+width:900px;
+height:500px;
+border-radius:80px;
+
+background:#f5d6b4; /* LIGHT BROWN */
+padding:40px;
+
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+gap:60px;
+
+box-shadow:0 10px 40px rgba(0,0,0,0.2);
+}
+
+/* ===== KHUNG THÔNG BÁO ===== */
+.thank-box{
+width:500px;
+padding:40px;
+text-align:center;
+
+background:#fff3b0; /* LIGHT YELLOW */
+border-radius:60px;
+
+box-shadow:0 5px 20px rgba(0,0,0,0.2);
+}
+
+.thank-box h2{
+margin-bottom:10px;
+}
+
+/* ===== NÚT ===== */
+.button-group{
+display:flex;
+gap:60px;
+}
+
+.nav-btn{
+width:150px;
+padding:25px;
+
+text-align:center;
+text-decoration:none;
+font-weight:bold;
+color:black;
+
+background:#fff3b0; /* LIGHT YELLOW */
+border-radius:40px;
+
+transition:0.3s;
+}
+
+.nav-btn:hover{
+transform:translateY(-5px);
+box-shadow:0 8px 20px rgba(0,0,0,0.3);
+}
